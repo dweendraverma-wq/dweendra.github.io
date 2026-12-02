@@ -355,7 +355,7 @@
         <h1>Dweendra<br><span class="accent">Verma</span></h1>
         <div class="hero-title">AI Training &amp; LLM Evaluation Specialist</div>
         <p class="hero-desc">
-          2+ years specializing in RLHF-based tasks, preference ranking, pairwise comparison,
+          <span class="experience-years">3+</span> years specializing in RLHF-based tasks, preference ranking, pairwise comparison,
           prompt-response evaluation, and rubric-based grading. Helping AI systems become more
           accurate, safe, and aligned with human intent.
         </p>
@@ -382,7 +382,7 @@
   <!-- STATS -->
   <div class="stats-strip fade-up">
     <div class="stat">
-      <div class="stat-num">2+</div>
+      <div class="stat-num experience-years">3+</div>
       <div class="stat-label">Years Experience</div>
     </div>
     <div class="stat">
@@ -605,6 +605,19 @@
     el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
     observer.observe(el);
   });
+</script>
+
+
+<script>
+  // AI training and evaluation experience began in 2023.
+  // The displayed experience increases automatically each calendar year.
+  (function () {
+    const EXPERIENCE_START_YEAR = 2023;
+    const experienceYears = Math.max(0, new Date().getFullYear() - EXPERIENCE_START_YEAR);
+    document.querySelectorAll('.experience-years').forEach(function (element) {
+      element.textContent = experienceYears + '+';
+    });
+  })();
 </script>
 
 </body>
